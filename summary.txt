@@ -1,0 +1,9 @@
+BEST SUMMARIZATION METHOD: Summa
+
+SUMMARY:
+What I was actually doing here was teaching her neural network (brain) the features of a lion like exactly how Machine Learning Engineers would train the machine to learn new features. After telling her the features of a lion, asked her "Can you draw these for me?" She happily drew almost a similar figure to that of a dog she drew before. The neurons grouped together with features like face, body, legs, tail and a beard forms a lion. Once all the features are there, the neurons will send a signal that the picture you are looking at is a lion and not a dog. Tanishi: Yes. Me: So, for a dog, the features are face, body, legs and tail. All neurons work together like your friends and identify lion and dog. Neural network is a group of neuron friends identifying lions and dogs.
+
+REASON FOR SELECTION:
+Summa provides the most balanced and comprehensive summary because it preserves the story's context (father teaching daughter), explains the key concept (neural networks work by identifying features), includes the practical example (dog vs lion classification), maintains readability and coherent flow, and captures both the emotional narrative and technical explanation.
+
+NOTE: Gensim's summarization module was removed in version 4.0+, so Summa was used as an alternative, which implements the same TextRank algorithm.
